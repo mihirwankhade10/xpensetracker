@@ -5,7 +5,7 @@ import './ExpenseList.css';
 const getCategoryIcon = (category) => {
   switch (category) {
     case 'Food': return <FaUtensils />;
-    case 'Transport': return <FaCar />;
+    case 'Travel': return <FaCar />;
     case 'Entertainment': return <FaFilm />;
     case 'Utilities': return <FaBolt />;
     case 'Health': return <FaHeartbeat />;

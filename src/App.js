@@ -69,6 +69,7 @@ const AppContent = () => {
         <section className="top-section">
           <WalletBalance
             balance={walletBalance}
+            expenses={expenses}
             onAddIncome={() => setIsIncomeModalOpen(true)}
             onAddExpense={openAddExpenseModal}
           />

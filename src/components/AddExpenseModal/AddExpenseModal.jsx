@@ -123,7 +123,7 @@ const AddExpenseModal = ({
         >
           <option value="" disabled>Select Category</option>
           <option value="Food">Food</option>
-          <option value="Transport">Transport</option>
+          <option value="Travel">Travel</option>
           <option value="Entertainment">Entertainment</option>
           <option value="Utilities">Utilities</option>
           <option value="Health">Health</option>

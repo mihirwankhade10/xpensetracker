@@ -3,7 +3,7 @@ import { PieChart, Pie, Cell, Tooltip, ResponsiveContainer, Legend } from 'recha
 
 const COLORS = {
   Food: '#0088FE',
-  Transport: '#00C49F',
+  Travel: '#00C49F',
   Entertainment: '#FFBB28',
   Utilities: '#FF8042',
   Health: '#AF19FF',
